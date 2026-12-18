@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FAFCFA;
+    color: #17251B;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Glassmorphism & Custom aesthetic styling */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(232, 247, 233, 0.9);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(226, 239, 228, 0.9);
+}
+
+.glass-badge {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(199, 237, 203, 0.8);
+  box-shadow: 0 10px 25px -5px rgba(22, 138, 69, 0.12), 0 4px 10px -2px rgba(0, 0, 0, 0.04);
+}
+
+/* Aesthetic Pastel Gradient Mesh */
+.hero-gradient-mesh {
+  background: 
+    radial-gradient(circle at 18% 25%, rgba(232, 247, 233, 0.85) 0%, transparent 45%),
+    radial-gradient(circle at 82% 35%, rgba(199, 237, 203, 0.55) 0%, transparent 50%),
+    radial-gradient(circle at 50% 80%, rgba(242, 250, 243, 0.95) 0%, transparent 60%);
+}
+
+/* Subtle dot grid pattern */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(22, 138, 69, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F2FAF3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C7EDCB;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9CE0A4;
+}
